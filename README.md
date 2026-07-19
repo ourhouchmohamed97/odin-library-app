@@ -6,9 +6,9 @@ Users can add books, remove them from the library, and toggle their read status 
 
 ---
 
-## Preview
+## Live Demo
 
-![Live Demo](https://ourhouchmohamed97.github.io/odin-library-app/)
+👉 **[View the project here](https://ourhouchmohamed97.github.io/odin-library-app/)**
 
 ---
 
